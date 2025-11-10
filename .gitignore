@@ -1,0 +1,6 @@
+# Compiled Java class files
+bin/
+*.class
+
+# VS Code specific
+.vscode/
